@@ -1,0 +1,34 @@
+# Subtitles for [Toonworld4all] Akuma-Kun S01E06 1080p HEVC 10bit NF WEB-DL Multi Audio DDP5.1 ESub
+
+Language: eng
+Title: English (Forced)
+Format: srt (subrip)
+URL: https://user-images.lasyhost.tech/subtitles/f039a56955765f28a65185e07e96e77b.srt
+Filename: cadc82ccb5fb49a4_eng_0.srt
+
+--------------------------------------------------------------------------------
+
+Language: eng
+Title: English (SDH)
+Format: srt (subrip)
+URL: https://user-images.lasyhost.tech/subtitles/268e5bb12b9c32ad21e55cc50b46caf0.srt
+Filename: 0949eefa7c3928b3_eng_1.srt
+
+--------------------------------------------------------------------------------
+
+Language: eng
+Title: English
+Format: srt (subrip)
+URL: https://user-images.lasyhost.tech/subtitles/4ff52be8b6e3fbb804692acca170e49a.srt
+Filename: 3d15c3b1d34d2297_eng_2.srt
+
+--------------------------------------------------------------------------------
+
+Language: eng
+Title: English
+Format: srt (subrip)
+URL: https://user-images.lasyhost.tech/subtitles/679f8e92f199d87b0fb46fde0e26c592.srt
+Filename: fd6956d009e395a7_eng_3.srt
+
+--------------------------------------------------------------------------------
+
